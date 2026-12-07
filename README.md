@@ -52,20 +52,25 @@ Repositori ini digunakan untuk mendokumentasikan seluruh materi perkuliahan, mod
 
 ```text
 IKK/
-├── README.md                                             # Hub utama repositori dan navigasi dokumen
-├── materi/                                               # Modul perkuliahan (Slide PDF & Rangkuman MD)
-│   ├── 02-creative-thinking-problem-identification.pdf   # Modul 02 (Slide Resmi UGM)
-│   ├── 02-creative-thinking-problem-identification.md    # Modul 02 (Dokumentasi Lengkap Markdown)
-│   ├── 03-riset-pasar-customer-discovery.pdf             # Modul 03 (Slide Resmi UGM)
-│   ├── 03-riset-pasar-customer-discovery.md              # Modul 03 (Dokumentasi Lengkap Markdown)
-│   ├── 04-vpc-bmc.pdf                                    # Modul 04 (Slide Resmi UGM)
-│   └── 04-vpc-bmc.md                                     # Modul 04 (Dokumentasi Lengkap Markdown)
-└── tugas/                                                # Hasil kerja tim, wawancara, dan riset lapangan
-    ├── riset-threads.md                                  # Riset kuantitatif Threads via sweep CLI
-    ├── tugas-01-creative-thinking.md                     # Tugas Minggu 2: Problem Identification & Ideasi
-    ├── tugas-02-customer-discovery.md                    # Tugas Minggu 3: Wawancara 10 Pengguna & Validasi
-    ├── tugas-03-vpc-bmc.md                               # Tugas Minggu 4: VPC, Market Size, & BMC
-    └── tugas-04-prioritas-fitur-mvp.md                   # Perumusan Nama Produk & Seleksi Fitur MVP
+├── README.md                                                        # Hub utama repositori dan navigasi dokumen
+├── materi/                                                          # Modul perkuliahan (Slide PDF, Rangkuman MD, & Contoh Pitch Deck)
+│   ├── 01-pengantar-kewirausahaan-it-mindset.pdf                    # Modul 01 (Slide Resmi UGM)
+│   ├── 02-creative-thinking-problem-identification.pdf              # Modul 02 (Slide Resmi UGM)
+│   ├── 02-creative-thinking-problem-identification.md               # Modul 02 (Dokumentasi Lengkap Markdown)
+│   ├── 03-riset-pasar-customer-discovery.pdf                        # Modul 03 (Slide Resmi UGM)
+│   ├── 03-riset-pasar-customer-discovery.md                         # Modul 03 (Dokumentasi Lengkap Markdown)
+│   ├── 04-vpc-bmc.pdf                                               # Modul 04 (Slide Resmi UGM)
+│   ├── 04-vpc-bmc.md                                                # Modul 04 (Dokumentasi Lengkap Markdown)
+│   ├── 09-revenue-model-pricing-keuangan.pdf                        # Modul 09 (Slide Resmi UGM)
+│   ├── 13-strategi-pemasaran-pitch-deck.pdf                         # Modul 13 (Slide Resmi UGM)
+│   └── contoh-pitch-deck/                                           # Referensi contoh pitch deck kelas IKK (6 PDF)
+└── tugas/                                                           # Hasil kerja tim, wawancara, dan riset lapangan
+    ├── [IKK] Kelompok Dekat.in — Dokumentasi Tugas & Proyek Bisnis.pdf  # Ekspor lengkap Google Docs kelompok (Tugas 1–6)
+    ├── riset-threads.md                                             # Riset kuantitatif Threads via sweep CLI
+    ├── tugas-01-creative-thinking.md                                # Tugas Minggu 2: Problem Identification & Ideasi
+    ├── tugas-02-customer-discovery.md                               # Tugas Minggu 3: Wawancara 10 Pengguna & Validasi
+    ├── tugas-03-vpc-bmc.md                                          # Tugas Minggu 4: VPC, Market Size, & BMC
+    └── tugas-04-prioritas-fitur-mvp.md                              # Perumusan Nama Produk & Seleksi Fitur MVP
 ```
 
 ---
@@ -74,9 +79,13 @@ IKK/
 
 | Pertemuan / Topik | Judul Materi | Dokumen Presentasi | Catatan & Rangkuman MD |
 | :---: | :--- | :---: | :---: |
+| **Modul 01** | **Pengantar Kewirausahaan IT & Mindset**<br>*Konsep kewirausahaan, karakteristik techpreneurship, pembentukan tim, & peluang/tantangan.* | [📄 Slide PDF](materi/01-pengantar-kewirausahaan-it-mindset.pdf) | — |
 | **Modul 02** | **Creative Thinking & Problem Identification**<br>*"Jangan mulai dari aplikasi. Mulailah dari masalah."* | [📄 Slide PDF](materi/02-creative-thinking-problem-identification.pdf) | [📖 Baca Markdown](materi/02-creative-thinking-problem-identification.md) |
 | **Modul 03** | **Riset Pasar & Customer Discovery**<br>*Metode wawancara pelanggan, pemetaan persona, dan observasi.* | [📄 Slide PDF](materi/03-riset-pasar-customer-discovery.pdf) | [📖 Baca Markdown](materi/03-riset-pasar-customer-discovery.md) |
 | **Modul 04** | **Value Proposition Canvas (VPC) & BMC**<br>*Menyelaraskan solusi dengan kebutuhan pasar dan model bisnis.* | [📄 Slide PDF](materi/04-vpc-bmc.pdf) | [📖 Baca Markdown](materi/04-vpc-bmc.md) |
+| **Modul 09** | **Revenue Model, Pricing Strategy & Keuangan**<br>*Sumber pendapatan, penetapan harga, Cash Flow, Burn Rate, Runway, & CAC vs LTV.* | [📄 Slide PDF](materi/09-revenue-model-pricing-keuangan.pdf) | — |
+| **Modul 13** | **Strategi Pemasaran & Pitch Deck**<br>*Go-To-Market (GTM), peluncuran produk, saluran distribusi, & formula Pitch Deck.* | [📄 Slide PDF](materi/13-strategi-pemasaran-pitch-deck.pdf) | — |
+| **Referensi** | **Contoh Pitch Deck Kelas IKK**<br>*6 berkas PDF referensi pitch deck (CoMeal, Morikis, Campus Tour TEDI, Templatify, SNACKISTRY, YoFutsal).* | [📁 Lihat Folder](materi/contoh-pitch-deck/) | — |
 
 ---
 
@@ -89,3 +98,4 @@ IKK/
 | **Tugas Minggu 3** | Customer Discovery & Validasi Lapangan | Target user awal, persona Ibu Rina, transkrip 10 wawancara pengguna, validasi, & pivot solusi hyperlocal | [Lihat Berkas](tugas/tugas-02-customer-discovery.md) |
 | **Tugas Minggu 4** | Value Proposition Canvas & Business Model Canvas | Penyusunan VPC, perumusan Value Proposition Statement, estimasi TAM/SAM/SOM, & 9 blok BMC | [Lihat Berkas](tugas/tugas-03-vpc-bmc.md) |
 | **Prioritas MVP** | Inventarisasi Fitur & Perumusan MVP | Usulan nama produk, sortir 10 kandidat fitur dengan uji eliminasi (litmus test), & paket MVP | [Lihat Berkas](tugas/tugas-04-prioritas-fitur-mvp.md) |
+| **Dokumentasi Lengkap** | Ekspor Google Docs Kelompok (48 hlm.) | Kompilasi seluruh tugas termasuk *Revenue Model, BEP, Cash Flow, CAC & LTV* serta *STP, Go-to-Market, Marketing Metrics & Pitch Deck* | [Lihat PDF](tugas/%5BIKK%5D%20Kelompok%20Dekat.in%20%E2%80%94%20Dokumentasi%20Tugas%20%26%20Proyek%20Bisnis.pdf) |
